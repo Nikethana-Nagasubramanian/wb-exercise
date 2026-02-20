@@ -1,0 +1,223 @@
+[
+  {
+    "id": "hazard-01",
+    "type": "High Wind",
+    "severity": "Critical",
+    "risk_score": 95,
+    "description": "Sustained gusts > 45 mph with high vegetation encroachment risk along corridor.",
+    "affected_assets": ["S-001", "S-002"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.4194, 37.7749]
+  },
+  {
+    "id": "hazard-02",
+    "type": "Wildfire",
+    "severity": "Extreme",
+    "risk_score": 98,
+    "description": "Red Flag Warning; extreme heat and low humidity near transmission corridor.",
+    "affected_assets": ["S-014", "S-019"],
+    "zone": "South Bay",
+    "coordinates": [-121.8863, 37.3382]
+  },
+  {
+    "id": "hazard-03",
+    "type": "Precipitation",
+    "severity": "High",
+    "risk_score": 78,
+    "description": "Expected rainfall > 3 in; localized flooding risk in low-lying zones.",
+    "affected_assets": ["S-006"],
+    "zone": "East Bay",
+    "coordinates": [-122.2711, 37.8044]
+  },
+  {
+    "id": "hazard-04",
+    "type": "Seismic Activity",
+    "severity": "High",
+    "risk_score": 82,
+    "description": "Proximity to Hayward Fault; elevated ground displacement risk for equipment.",
+    "affected_assets": ["S-008", "S-041"],
+    "zone": "East Bay",
+    "coordinates": [-122.2585, 37.8708]
+  },
+  {
+    "id": "hazard-05",
+    "type": "Wildfire",
+    "severity": "Critical",
+    "risk_score": 91,
+    "description": "Dry fuel conditions in surrounding hillsides; fire weather watch in effect.",
+    "affected_assets": ["S-025", "S-029"],
+    "zone": "North Bay",
+    "coordinates": [-122.4580, 38.0586]
+  },
+  {
+    "id": "hazard-06",
+    "type": "Heat Wave",
+    "severity": "High",
+    "risk_score": 76,
+    "description": "Forecast temperatures > 105 °F; transformer thermal limits may be exceeded.",
+    "affected_assets": ["S-034"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.3060, 37.5640]
+  },
+  {
+    "id": "hazard-07",
+    "type": "Landslide",
+    "severity": "Moderate",
+    "risk_score": 64,
+    "description": "Saturated hillside above substation access road; potential debris flow.",
+    "affected_assets": ["S-011"],
+    "zone": "East Bay",
+    "coordinates": [-122.1608, 37.7219]
+  },
+  {
+    "id": "hazard-08",
+    "type": "Flooding",
+    "severity": "Critical",
+    "risk_score": 88,
+    "description": "Creek adjacent to substation projected to exceed flood stage by 2 ft.",
+    "affected_assets": ["S-039", "S-036"],
+    "zone": "South Bay",
+    "coordinates": [-122.0100, 37.4690]
+  },
+  {
+    "id": "hazard-09",
+    "type": "High Wind",
+    "severity": "Moderate",
+    "risk_score": 62,
+    "description": "Wind advisory; sustained 35 mph with gusts to 50 mph expected overnight.",
+    "affected_assets": ["S-021", "S-026"],
+    "zone": "North Bay",
+    "coordinates": [-122.7144, 38.4405]
+  },
+  {
+    "id": "hazard-10",
+    "type": "Vegetation Encroachment",
+    "severity": "High",
+    "risk_score": 73,
+    "description": "Overgrown eucalyptus within 10 ft of conductor; clearance violation.",
+    "affected_assets": ["S-031"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.4780, 37.8950]
+  },
+  {
+    "id": "hazard-11",
+    "type": "Wildfire",
+    "severity": "Extreme",
+    "risk_score": 97,
+    "description": "Active fire 2 mi east; PSPS de-energization under consideration.",
+    "affected_assets": ["S-044", "S-011"],
+    "zone": "East Bay",
+    "coordinates": [-121.8890, 37.3360]
+  },
+  {
+    "id": "hazard-12",
+    "type": "Seismic Activity",
+    "severity": "Moderate",
+    "risk_score": 58,
+    "description": "M3.2 swarm activity detected 8 mi from substation; monitoring elevated.",
+    "affected_assets": ["S-015"],
+    "zone": "South Bay",
+    "coordinates": [-121.8947, 37.3639]
+  },
+  {
+    "id": "hazard-13",
+    "type": "Heat Wave",
+    "severity": "Critical",
+    "risk_score": 89,
+    "description": "Multi-day heat event; peak load forecast exceeds substation rated capacity.",
+    "affected_assets": ["S-002", "S-031"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.4477, 37.7689]
+  },
+  {
+    "id": "hazard-14",
+    "type": "Flooding",
+    "severity": "High",
+    "risk_score": 75,
+    "description": "Atmospheric river event; storm drain capacity exceeded near substation.",
+    "affected_assets": ["S-029"],
+    "zone": "North Bay",
+    "coordinates": [-122.4660, 38.5100]
+  },
+  {
+    "id": "hazard-15",
+    "type": "Vegetation Encroachment",
+    "severity": "Moderate",
+    "risk_score": 55,
+    "description": "Overgrown brush within 15 ft of equipment pad; scheduled trimming overdue.",
+    "affected_assets": ["S-003", "S-007"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.3929, 37.7924]
+  },
+  {
+    "id": "hazard-16",
+    "type": "Precipitation",
+    "severity": "Moderate",
+    "risk_score": 52,
+    "description": "Moderate rainfall forecast; standing water observed near ground-level switchgear.",
+    "affected_assets": ["S-009", "S-042"],
+    "zone": "East Bay",
+    "coordinates": [-122.2860, 37.8716]
+  },
+  {
+    "id": "hazard-17",
+    "type": "High Wind",
+    "severity": "Moderate",
+    "risk_score": 59,
+    "description": "Wind advisory for exposed ridge location; loose debris risk to outdoor equipment.",
+    "affected_assets": ["S-004", "S-032"],
+    "zone": "SF Peninsula",
+    "coordinates": [-122.4366, 37.7432]
+  },
+  {
+    "id": "hazard-18",
+    "type": "Heat Wave",
+    "severity": "Moderate",
+    "risk_score": 57,
+    "description": "Inland temperatures approaching 100 °F; cooling systems on older transformers flagged.",
+    "affected_assets": ["S-012", "S-016"],
+    "zone": "South Bay",
+    "coordinates": [-121.9886, 37.5485]
+  },
+  {
+    "id": "hazard-19",
+    "type": "Flooding",
+    "severity": "Moderate",
+    "risk_score": 61,
+    "description": "Low-lying substation near creek with minor flood stage exceedance expected.",
+    "affected_assets": ["S-013", "S-043"],
+    "zone": "East Bay",
+    "coordinates": [-122.0864, 37.6688]
+  },
+  {
+    "id": "hazard-20",
+    "type": "Landslide",
+    "severity": "Moderate",
+    "risk_score": 50,
+    "description": "Hillside erosion noted upslope from access road after recent rains.",
+    "affected_assets": ["S-022", "S-024"],
+    "zone": "North Bay",
+    "coordinates": [-122.6590, 38.2919]
+  },
+  {
+    "id": "hazard-21",
+    "type": "Seismic Activity",
+    "severity": "Moderate",
+    "risk_score": 53,
+    "description": "Minor tremor cluster 12 mi from substation; precautionary monitoring activated.",
+    "affected_assets": ["S-017", "S-020"],
+    "zone": "South Bay",
+    "coordinates": [-122.0308, 37.3318]
+  },
+  {
+    "id": "hazard-22",
+    "type": "Wildfire",
+    "severity": "Moderate",
+    "risk_score": 60,
+    "description": "Elevated fire weather index; dry grass within defensible space perimeter.",
+    "affected_assets": ["S-028", "S-033"],
+    "zone": "North Bay",
+    "coordinates": [-122.5880, 38.2500]
+  }
+]
+
