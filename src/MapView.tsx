@@ -413,7 +413,8 @@ export default function MapView() {
             display: "flex",
             flexDirection: isPanelCollapsed ? "column" : "row",
             alignItems: "center",
-            justifyContent: isPanelCollapsed ? "center" : "space-between",
+            justifyContent: isPanelCollapsed ? "center" : "flex-start",
+            gap: isPanelCollapsed ? 0 : 12,
             height: 64,
             width: "100%",
           }}
@@ -443,7 +444,7 @@ export default function MapView() {
 
           {!isPanelCollapsed && (
             <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <div style={{ fontSize: 18, fontWeight: 700, color: "#111827", letterSpacing: "-0.01em" }}>GridMonitor</div>
+              <div style={{ fontSize: 18, fontWeight: 700, color: "#111827", letterSpacing: "-0.01em" }}>Grid Monitor</div>
             </div>
           )}
         </div>
@@ -492,7 +493,7 @@ export default function MapView() {
                     <div style={{ color: "#9ca3af", fontSize: 12, textAlign: "center", padding: "20px 0" }}>No assets found in this area.</div>
                   ) : (
                     <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                      <div style={{ fontSize: 14, fontWeight: 700, color: "#111827", marginBottom: 12, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                      <div style={{ fontSize: 14, fontWeight: 700, color: "#111827", marginBottom: 12, display: "flex", justifyContent: "flex-start", gap: 8, alignItems: "center" }}>
                         <span>Substations</span>
                         <span style={{ fontSize: 14, background: "#7720f115", color: "#7720f1", padding: "2px 8px", borderRadius: 6, fontWeight: 700 }}>{countySubstations.length}</span>
                       </div>
